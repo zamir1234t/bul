@@ -4,7 +4,6 @@ function footer() {
   return (
     <div>
       <footer>
-        dfkjvugdtc
       </footer>
     </div>
   )

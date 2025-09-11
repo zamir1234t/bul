@@ -47,7 +47,7 @@ function App() {
           <p>... создает стильные <strong>шаблоны сайтов HTML5 <br />
           , которые:</strong></p>
         </div>
-        <div className="local-button-1">
+        <div className="local-button-1 d-flex">
           <button>
             <span>
             contact</span>

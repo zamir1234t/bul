@@ -1,78 +1,104 @@
-body{
+body {
     height: 500vh;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-.button-2  {
-    background-image: url('https://html5up.net/uploads/images/paradigm-shift.jpg');
+  }
+  
+  .button-2 {
+    background-image: url("https://html5up.net/uploads/images/paradigm-shift.jpg");
     background-size: cover;
     background-position: center;
-    width: 100%; 
-    max-width: 1200px; 
+    width: 100%;
+    max-width: 1200px;
     height: 365px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 0 auto; 
+    margin: 0 auto;
+    border-radius: 10px;
   }
   
-.top-inifin-20 button{
+  .rigth-20 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .top-inifin-20 button {
     position: relative;
     left: 300px;
     border: 1px solid black;
     width: 150px;
     background: transparent;
     border-radius: 5px;
-}
-
-.inifin-21 button{
+  }
+  
+  .inifin-21 button {
     position: relative;
     left: 350px;
     border-radius: 5px;
-    background-color: black;
-    color: white;
-}
-.inifin-21 button:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+  }
+  
+  .inifin-21 button:hover {
     background-color: #e7746e;
-   transition:  0.3s ease-in-out ; 
-}
+    transition: 0.3s ease-in-out;
+  }
 
-/* .one-onli{
+  .one-1-buttton button {
     display: none;
-}
+  }
 
-.two-onli{
-    display: none;
-} */
-
-@media (max-width: 712px) and (min-width: 120px) {
+  .button-3{
+    background-image: url("https://html5up.net/uploads/images/massively.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+  }
+  
+  .one-onl{
+    color: white;
+  }
+  
+  @media (max-width: 1024px) {
     .button-2 {
-        height: 210px;
-        width: 380px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+      height: 210px;
+      width: 384;
     }
-    .top-inifin-20 button{
+    .button-3 {
+      height: 210px;
+      width: 384;
+    }
+  
+    .top-inifin-20 button,
+    .inifin-21 button {
       display: none;
     }
-    
-    .inifin-21 button{
-        display: none;
+  
+    .one-1-buttton {
+      border: 1px solid black;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
     }
-    .one-1-buttton{
-        border: 1px solid black;
-        width: 380px;
-        max-width: 450px;
-        justify-content: space-around;
-        align-items: center;
+  
+    .one-1-buttton button {
+        display: block;
+      width: 100px;
+      background-color: black;
+      color: white;
+      border-radius: 5px;
+      height: 30px;
     }
-    .one-1-buttton button{
-        width: 100px;
-        background-color: black;
-        color: white;
-        border-radius: 5px;
-    }
-}
+  }
+  

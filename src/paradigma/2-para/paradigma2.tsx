@@ -1,4 +1,3 @@
-import React from 'react'
 import './para2.css'
 
 function Paradigma2() {

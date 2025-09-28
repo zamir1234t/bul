@@ -1,8 +1,8 @@
 body {
-    height: 500vh;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    height: 100px !important;
   }
   
   .button-2 {
@@ -63,20 +63,128 @@ body {
     align-items: center;
     margin: 0 auto;
     border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .button-4{
+    background-image: url("	https://html5up.net/uploads/images/ethereal.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  .button-5{
+    background-image: url("	https://html5up.net/uploads/images/story.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
   }
   
-  .one-onl{
-    color: white;
+  .button-6{
+    background-image: url("	https://html5up.net/uploads/images/dimension.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
   }
-  
+
+  .button-7{
+    background-image: url("https://html5up.net/uploads/images/editorial.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .button-8{
+    background-image: url("https://html5up.net/uploads/images/forty.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .button-9{
+    background-image: url("https://html5up.net/uploads/images/stellar.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .button-10{
+    background-image: url("https://html5up.net/uploads/images/multiverse.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
   @media (max-width: 1024px) {
-    .button-2 {
+    .button-2,
+    .button-3,
+    .button-4,
+    .button-5,
+    .button-6,
+    .button-7,
+    .button-8,
+    .button-9,
+    .button-10 {
       height: 210px;
-      width: 384;
-    }
-    .button-3 {
-      height: 210px;
-      width: 384;
+      width: 284;
+      background-size: cover;
+      background-position: center;
+      object-fit: cover;
     }
   
     .top-inifin-20 button,
@@ -86,10 +194,12 @@ body {
   
     .one-1-buttton {
       border: 1px solid black;
+      border-top: none;
       width: 100%;
       display: flex;
       justify-content: space-around;
       align-items: center;
+      padding: 10px;
     }
   
     .one-1-buttton button {
@@ -99,6 +209,14 @@ body {
       color: white;
       border-radius: 5px;
       height: 30px;
+    }
+    .two-onli:active {
+      background-color: #e7746e;
+      transition: 0.3s ease-in-out;
+    }
+    .one-onli:active {
+      background-color: #e7746e;
+      transition: 0.3s ease-in-out;
     }
   }
   

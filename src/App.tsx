@@ -1,5 +1,5 @@
 import "./App.css";
-import Footer from "./footer/footer";
+import Footer from "./footer/header";
 
 function App() {
   return (
@@ -45,12 +45,12 @@ function App() {
         </div>
         <div className="text-perf">
           <p>... создает стильные <strong>шаблоны сайтов HTML5 <br />
-          , которые:</strong></p>
+            , которые:</strong></p>
         </div>
         <div className="local-button-1 d-flex">
           <button>
             <span>
-            contact</span>
+              contact</span>
             <div className="container">
               <svg
                 className="icon"
@@ -95,7 +95,7 @@ function App() {
           </button>
         </div>
       </main>
-      <Footer/>
+      <Footer />
     </>
   );
 }

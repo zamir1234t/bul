@@ -18,7 +18,9 @@ function Paradigma2() {
                   feugiat magna tempus, sed et lorem adipiscing.
                 </p>
              </div>
+             
          </div>
+         
         </>
     )
 }

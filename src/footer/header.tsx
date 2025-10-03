@@ -1,6 +1,7 @@
 import "./footer.css";
 import { Link , Outlet} from "react-router";
 
+
 function footer() {
 
   return (

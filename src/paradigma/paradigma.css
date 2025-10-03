@@ -6,7 +6,7 @@ body{
 }
 
 .paradigma {
-    background-color: black;
+    background: #000000;
     color: white;
     padding: 20px;
     width: 100%;
@@ -280,18 +280,182 @@ display: none;
   width: 90%;             
   text-align: center;      
   word-wrap: break-word;   
-  line-height: 1.6;
+  line-height: 1.6; 
 }
 
-.span-in-top span{
+.span-in-top p{
   display: block;
-  margin-top: 10rem;
+  margin-top: 8rem;
   font-size: 16px;
   color: grey;
 }
 
 .overlay{
   display: none;
+}
+
+.center-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh; 
+}
+
+.img-width {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 500px; 
+  width: 100%;
+}
+
+.img-width img {
+  max-width: 100%; 
+  height: auto;
+  display: block;
+}
+
+.text-bottom{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+}
+
+
+
+.ul-center li {
+  list-style: none;
+  display: flex;
+  align-items: center; 
+  gap: 30px; 
+  margin-top: 30px;
+  color: grey;
+}
+
+.ul-center li i {
+  font-size:40px; 
+  box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+  border-radius: 10px;
+  height: 45px;
+  border-style: dashed;
+}
+
+.l-center-text{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.image-ts{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.center-local-img img{
+  width: 75%;
+  height: 400px;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  cursor: pointer;
+}
+
+.modal-img {
+  width: 50%;
+  height: 80%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 20px white;
+}
+
+.close-btn{
+  position: absolute;
+  top: 10px;
+  right: 70px;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 9999;
+  width: 50px;
+  height: 50px;
+  background: transparent;
+}
+
+.img-row {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start; 
+  max-width: 1000px;
+  margin: 60px auto;
+}
+
+.img-1-rigth,
+.img-2-left {
+  width: 35%; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.img-2-left img{
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+}
+.img-1-rigth img{
+  width: 200px;
+  cursor: pointer;
+}
+
+.img-kol {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  max-width: 1000px;
+  margin: 60px auto;
+}
+
+.img-center-kol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;  
+}
+
+.img-center-kol img {
+  width: 61.9%;
+  height: auto;
+  display: block; 
+  cursor: pointer;
 }
 
 
@@ -396,4 +560,31 @@ display: none;
   background-color: aqua;
 }
 
+.center-img{
+  display: none;
+}
+
+.text-bottom{
+  display: none;
+}
+.ul-center{
+  display: none!important;
+}
+
+
+.l-center-text{
+  display: none;
+}
+.image-ts{
+  display: none;
+}
+.center-local-img{
+  display: none;
+}
+.img-row{
+  display: none;
+}
+.img-kol{
+  display: none;
+}
 }

@@ -63,14 +63,14 @@
   }
 }
 
-@media (max-width: 500px) {
+@media (max-width: 490px) {
   .local-im {
-    top: 600px; /* новые координаты */
+    top: 600px; 
     max-width: 90%;
   }
 
   .golyboy {
-    top: 400px; /* новые координаты */
+    top: 400px; 
     max-width: 90%;
   }
 }

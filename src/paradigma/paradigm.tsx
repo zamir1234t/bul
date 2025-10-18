@@ -1,15 +1,25 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useCallback  } from "react";
 import "./paradigma.css";
 import Paradigma2 from "./2-para/paradigma2";
 import { motion, AnimatePresence } from "framer-motion";
 
 
+
+
 function Paradigm() {
+  // состояние для загрузки файла 
   const [downloadCount, setDownloadCount] = useState(0);
+  // состояние для открытия картинок 
   const [isOpen, setIsOpen] = useState(false);
   const [isOpen2, setIsOpen2] = useState(false);
   const [isOpen3, setIsOpen3] = useState(false);
   const [isOpen4, setIsOpen4] = useState(false);
+  const [isOpen5, setIsOpen5] = useState(false);
+  const [isOpen6, setIsOpen6] = useState(false);
+  const [isOpen7, setIsOpen7] = useState(false);
+  const [isOpen8, setIsOpen8] = useState(false);
+  const [isOpen9, setIsOpen9] = useState(false);
+  const [isOpen10, setIsOpen10] = useState(false);
   // начальный скрулл 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -26,16 +36,16 @@ function Paradigm() {
     localStorage.setItem("downloadCount", downloadCount.toString());
   }, [downloadCount]);
   // скачивание файла 
-  const dowlandfile = (URL: string) => {
-    setDownloadCount((prev) => prev + 1);
-
-    const link = document.createElement("a");
-    link.href = URL;
-    link.download = "paradigm-shift.zip";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
+ const dowlandfile = useCallback((URL: string) => {
+  setDownloadCount((prev) => prev + 1);
+  const link = document.createElement("a");
+  link.href = URL;
+  link.download = "paradigm-shift.zip";
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  console.log("Файл скачан:", URL);
+}, []);
   // дефолтный цвет
   const defoltcolor = (e: React.MouseEvent<HTMLButtonElement>) => {
     const buttons = e.currentTarget.parentElement?.children;
@@ -64,23 +74,35 @@ function Paradigm() {
     }
   });
 
-// проверка какой картинка открывается если се вместе открывается то нужно закрыть 2 картинки и открыть 1 картинку 
-useEffect(() => {
+  // проверка какой картинка открывается если се вместе открывается то нужно закрыть 2 картинки и открыть 1 картинку 
+ useEffect(() => {
+  const allOpen = [isOpen, isOpen2, isOpen3, isOpen4, isOpen5, isOpen6, isOpen7, isOpen8, isOpen9, isOpen10];
+
   const foto = () => {
-    if(isOpen && isOpen2 && isOpen3 && isOpen4){
+    if (allOpen.every(Boolean)) {
       setIsOpen(false);
       setIsOpen2(false);
       setIsOpen3(false);
       setIsOpen4(false);
+      setIsOpen5(false);
+      setIsOpen6(false);
+      setIsOpen7(false);
+      setIsOpen8(false);
+      setIsOpen9(false);
+      setIsOpen10(false);
     }
-  }
-  console.log(isOpen || isOpen2 || isOpen3 || isOpen4);
+  };
+
+  console.log(isOpen , isOpen2, isOpen3, isOpen4, isOpen5, isOpen6, isOpen7, isOpen8, isOpen9, isOpen10);
+  
+
+  foto(); // проверяем сразу при изменении состояний
   window.addEventListener('resize', foto);
-  return () => {
-    window.removeEventListener('resize', foto);
-  }
-})
- 
+  return () => window.removeEventListener('resize', foto);
+}, [isOpen, isOpen2, isOpen3, isOpen4, isOpen5, isOpen6, isOpen7, isOpen8, isOpen9, isOpen10]);
+
+
+
 
 
 
@@ -93,10 +115,10 @@ useEffect(() => {
 
         <div className="line-button">
           <div className="button-digma">
-            <button onClick={defoltcolor}>desktop</button>
-            <button onClick={defoltcolor}>tablet</button>
-            <button onClick={defoltcolor}>tablet(portrait)</button>
-            <button onClick={defoltcolor}>mobile</button>
+            <button type="submit" onClick={defoltcolor}>desktop</button>
+            <button type='submit' onClick={defoltcolor}>tablet</button>
+            <button type='submit' onClick={defoltcolor}>tablet(portrait)</button>
+            <button type='submit' onClick={defoltcolor}>mobile</button>
           </div>
         </div>
 
@@ -107,7 +129,7 @@ useEffect(() => {
         <div className="local">
           <div className="local-content">
             <i className="fa-regular fa-paper-plane"></i>
-            <button onClick={() => dowlandfile("http://localhost:5173/men")}>
+            <button onClick={() => dowlandfile("https://github.com/facebook/react/blob/main/packages/react-devtools/README.md#the-react-tab-shows-no-components")}>
               Download ({downloadCount})
             </button>
           </div>
@@ -130,7 +152,7 @@ useEffect(() => {
       <div className="section d-flex">
         <div className="img-left">
           <div className="overlay-text">
-            <h2>Paradigm Shift</h2>
+            <h1>Paradigm Shift</h1>
             <p>
               A free responsive site template
               <br />
@@ -226,10 +248,10 @@ useEffect(() => {
                 adipiscing elit. Duis dapibus rutrum facilisis. Class aptent
                 taciti sociosqu ad litora torquent per conubia nostra, per
                 inceptos himenaeos. Etiam tristique libero br eu nibh
-                porttitor amet fermentum. Nullam venenatis erat id vehicula
+                porttitor amet fermentum. Nullam venenatis erat id vehicula 
                 ultrices sed ultricies condimentum. Magna sed etiam
-                consequat, et lorem adipiscing sed nulla. Volutpat nisl et
-                tempus et dolor libero, feugiat magna tempus, sed et lorem
+                consequat, et lorem adipiscing sed  nulla. Volutpat nisl et
+                tempus et dolor libero, feugiat magna tempus, sed et lorem 
                 adipiscing.
               </p>
             </div>
@@ -324,7 +346,73 @@ useEffect(() => {
               />
             </div>
           </div>
-          dfvhgv
+          <div className="i-m-g">
+            <div className="psev">
+              <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/05.jpg" alt=""
+              onClick={() => setIsOpen5(true)}
+              />
+            </div>
+          </div>
+          <div className="img-pol-row">
+            <div className="img-po-l">
+              <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/06.jpg" alt=""
+              onClick={() => setIsOpen6(true)}
+              />
+            </div>
+            <div className="img-po-r">
+              <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/07.jpg" alt=""
+              onClick={() => setIsOpen7(true)}
+              />
+            </div>
+          </div>
+          {/* карттики 2 штуки  */}
+          <div className="img-two">
+            <div className="img-two-1">
+              <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/08.jpg" alt="" 
+              onClick={() => setIsOpen8(true)}
+              />
+            </div>
+            <div className="img-two-2">
+              <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/09.jpg" alt=""
+              onClick={() => setIsOpen9(true)}
+              />
+            </div>
+          </div>
+          <div className="img-row-10 " >
+            <div className="img-10-10">
+              <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/10.jpg" alt=""
+              onClick={() => setIsOpen10(true)}
+              />
+            </div>
+          </div>
+          <div className="all-pointer">
+            <div className="pointer">
+              <span><strong>Proin tempus feugiat</strong> sed varius enim lorem ullamcorper <br /> dolore aliquam aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore.</span>
+            </div>
+            <div className="two-button-center d-flex justify-content-center align-items-center mt-4 gap-5">
+              <button type='submit'>Download</button>
+              <button type='submit'>Live Demo</button>
+            </div>
+            <div className="all-pointers-local">
+              <div className="input-gmail-top">
+              <div className="text-and-top">
+                <span><strong>Auctor commodo</strong> interdum et Malesuada Famouss ac  ante ipsum primis in <br /> faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis.</span>
+              </div>
+            </div>
+            <div className="input-stronges-2 d-flex justify-content-center align-items-center mt-5 gap-5">
+              <form action="" className="d-flex justify-content-center align-items-center gap-5">
+                <input type="text" placeholder="name" />
+              <input type="Email" placeholder="Email" />
+              </form>
+            </div>
+            <div className="textarea-center d-flex justify-content-center align-items-center mt-5 ">
+              <textarea name="" id=""  placeholder="Message"></textarea>
+            </div>
+            <div className="button-rigth20  mt-5">
+              <button type='submit'>Send Message</button>
+            </div>
+            </div>
+          </div>
         </div>
         <Paradigma2 />
       </div>
@@ -392,7 +480,7 @@ useEffect(() => {
               className="modal-img"
             />
             <button className="close-btn" onClick={() => setIsOpen3(false)}>
-              ✖  
+              ✖
             </button>
           </motion.div>
         )}
@@ -402,7 +490,7 @@ useEffect(() => {
         {isOpen4 && (
           <motion.div
             className="modal-overlay"
-            initial={{ opacity: 0, scaleZ: 0.9 }} 
+            initial={{ opacity: 0, scaleZ: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scaleZ: 0.9 }}
             transition={{ duration: 0.2 }}
@@ -412,8 +500,140 @@ useEffect(() => {
               src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/fulls/04.jpg"
               alt="full"
               className="modal-img"
-            />  
+            />
             <button className="close-btn" onClick={() => setIsOpen4(false)}>
+              ✖
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Увеличенное фото 5 */}
+      <AnimatePresence>
+        {isOpen5 && (
+          <motion.div
+            className="modal-overlay"
+            initial={{ opacity: 0, scaleZ: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scaleZ: 0.9 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsOpen5(false)}
+          >
+            <img
+              src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/fulls/05.jpg"
+              alt="full"
+              className="modal-img"
+            />
+            <button className="close-btn" onClick={() => setIsOpen5(false)}>
+              ✖
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Увеличенное фото 6 */}
+      <AnimatePresence>
+        {isOpen6 && (
+          <motion.div
+            className="modal-overlay"
+            initial={{ opacity: 0, scaleZ: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scaleZ: 0.9 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsOpen6(false)}
+          >
+            <img
+              src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/fulls/06.jpg"
+              alt="full"
+              className="modal-img"
+            />
+            <button className="close-btn" onClick={() => setIsOpen6(false)}>
+              ✖
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Увеличенное фото 7 */}
+      <AnimatePresence>
+        {isOpen7 && (
+          <motion.div
+            className="modal-overlay"
+            initial={{ opacity: 0, scaleZ: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scaleZ: 0.9 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsOpen7(false)}
+          >
+            <img
+              src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/07.jpg"
+              alt="full"
+              className="modal-img"
+            />
+            <button className="close-btn" onClick={() => setIsOpen7(false)}>
+              ✖
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Увеличенное фото 8 */}
+      <AnimatePresence>
+        {isOpen8 && (
+          <motion.div
+            className="modal-overlay"
+            initial={{ opacity: 0, scaleZ: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scaleZ: 0.9 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsOpen8(false)}
+          >
+            <img
+              src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/fulls/08.jpg"
+              alt="full"
+              className="modal-img"
+            />
+            <button className="close-btn" onClick={() => setIsOpen8(false)}>
+              ✖
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Увеличенное фото 9 */}
+      <AnimatePresence>
+        {isOpen9 && (
+          <motion.div
+            className="modal-overlay"
+            initial={{ opacity: 0, scaleZ: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scaleZ: 0.9 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsOpen9(false)}
+          >
+            <img
+              src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/fulls/09.jpg"
+              alt="full"
+              className="modal-img"
+            />
+            <button className="close-btn" onClick={() => setIsOpen9(false)}>
+              ✖
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Увеличенное фото 10 */}
+      <AnimatePresence>
+        {isOpen10 && (
+          <motion.div
+            className="modal-overlay"
+            initial={{ opacity: 0, scaleZ: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scaleZ: 0.9 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setIsOpen10(false)}
+          >
+            <img
+              src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/fulls/10.jpg"
+              alt="full"
+              className="modal-img"
+            />
+            <button className="close-btn" onClick={() => setIsOpen10(false)}>
               ✖
             </button>
           </motion.div>

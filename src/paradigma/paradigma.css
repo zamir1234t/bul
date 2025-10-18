@@ -2,7 +2,7 @@ body{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    height: 900px !important;
+    /* height: 2000px !important; */
 }
 
 .paradigma {
@@ -80,9 +80,9 @@ display: none;
   flex-direction: column;
   align-items: flex-end;
   position: relative;
-  width: 700px;
-  height: 850vh;
-  background: url('https://thumbs.dreamstime.com/b/%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B0%D1%8F%D1%81%D1%8C-%D0%BF%D0%BE%D0%BB%D0%B8%D1%8D%D1%82%D0%B8%D0%BB%D0%B5%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BF%D0%B0%D0%BA%D0%B5%D1%82-%D0%B2-%D1%84%D0%BE%D1%80%D0%BC%D0%B5-%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0-%D0%BC%D0%B8%D1%80%D0%B5-%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F-148811995.jpg') no-repeat center center;
+  width: 810px;
+  height: 900vh;
+  background: url('https://pibig.info/uploads/posts/2022-11/1668738295_1-pibig-info-p-yarko-goluboi-tsvet-oboi-1.jpg') no-repeat center center;
   background-size: cover;
 }
 
@@ -99,10 +99,12 @@ display: none;
   color: black;
 }
 
+
 .overlay-text i{
   font-size: 25px;
   cursor: pointer;
   transition:  0.3s ease-in-out;
+  margin-left: 100px;
 }
 
 
@@ -188,7 +190,7 @@ display: none;
 
 .text-in-top-7{
   position: absolute;
-  top: 290rem;
+  top: 308rem;
   left: 70%;
   transform: translateX(-50%);
   color: white;
@@ -199,7 +201,7 @@ display: none;
 
 .email-1{
   position: absolute;
-  top: 300rem;
+  top: 320rem;
   left: 70%;
   transform: translateX(-50%);
   color: white;
@@ -217,7 +219,7 @@ display: none;
 
 .phone-1{
   position: absolute;
-  top: 310rem;
+  top: 330rem;
   left: 70%;
   transform: translateX(-50%);
   color: white;
@@ -235,7 +237,7 @@ display: none;
 
 .Address{
   position: absolute;
-  top: 320rem;
+  top: 340rem;
   left: 70%;
   transform: translateX(-50%);
   color: white;
@@ -272,15 +274,16 @@ display: none;
 .width-1 {
   display: flex;
   justify-content: center; 
-  width: 100%;            
+  width: 100%;             
 }
 
 .span-in-top {
   max-width: 700px;        
   width: 90%;             
-  text-align: center;      
+  /* text-align: center;       */
   word-wrap: break-word;   
   line-height: 1.6; 
+  white-space: normal;
 }
 
 .span-in-top p{
@@ -288,6 +291,7 @@ display: none;
   margin-top: 8rem;
   font-size: 16px;
   color: grey;
+  white-space: normal;
 }
 
 .overlay{
@@ -381,12 +385,12 @@ display: none;
   left: 0;
   width: 100vw;
   height: 100vh;
-  background: rgba(0, 0, 0, 0.8);
+  background: rgba(0 ,0 255, 0.8);
+  backdrop-filter: blur(10px);
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 9999;
-  cursor: pointer;
 }
 
 .modal-img {
@@ -394,7 +398,7 @@ display: none;
   height: 80%;
   object-fit: cover;
   border-radius: 10px;
-  box-shadow: 0 0 20px white;
+  box-shadow: 0 0 100px white;
 }
 
 .close-btn{
@@ -458,6 +462,155 @@ display: none;
   cursor: pointer;
 }
 
+.i-m-g{
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  max-width: 1000px;
+  margin: 60px auto;
+}
+
+.psev img{
+  width: 460px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.img-pol-row{
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  max-width: 1000px;
+  margin: 60px auto;
+  gap: 50px;
+}
+
+.img-po-l img{
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.img-po-r img{
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.img-two{
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  max-width: 1000px;
+  margin: 90px auto;
+  gap: 50px;
+}
+.img-two-1 img{
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.img-two-2 img{
+  width: 200px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.img-row-10 {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start; 
+  max-width: 1000px;
+  margin: 60px auto;
+}
+
+.img-10-10 img{
+  width: 450px;
+  height: 300px;
+  cursor: pointer;
+}
+
+.pointer{
+  text-align: center;
+}
+
+.two-button-center button{
+  width: 250px;
+  height: 50px;
+  border-radius: 5px;
+}
+
+.two-button-center button:nth-child(1){
+  background-color: aqua;
+}
+
+.two-button-center button:nth-child(1):hover{
+  transition: 0.3s ease-in-out;
+}
+
+.two-button-center button:nth-child(2){
+  background: transparent;
+  border: 1px solid black;
+    transition: 0.3s ease-in-out;
+}
+
+.two-button-center button:nth-child(2):hover{
+  color: aqua;
+  border: 1px solid aqua;
+}
+
+
+.input-gmail-top{
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+  margin-top: 40px;
+}
+
+.text-and-top{
+  text-align: center;
+}
+
+.input-stronges-2 input{
+  width: 250px;
+  height: 50px;
+  border-radius: 5px;
+  border:  1px solid grey;
+  outline: none;
+  margin-top: 100px;
+}
+
+.input-stronges-2 input:focus:nth-child(1){
+  border: 1px solid aqua;
+}
+
+.input-stronges-2 input:focus:nth-child(2){
+  border: 1px solid aqua;
+}
+
+.textarea-center textarea{
+  width: 500px;
+  height: 300px;
+  border-radius: 5px;
+  margin-right: 50px;
+  border:  1px solid grey;
+  outline: none;
+  margin-top: 100px;
+}
+
+.textarea-center textarea:focus{
+  border: 1px solid aqua;
+}
+
+.button-rigth20 button{
+  margin-top: 10px;
+  background-color: aqua;
+  width: 200px;
+  text-align: center;
+  margin-left: 80px;
+  border-radius: 5px;
+}
 
 @media (max-width: 900px) {
     .paradigma  {
@@ -497,7 +650,7 @@ display: none;
       position: absolute;
       top: 0;
       left: 0;
-      width: 100%;
+      width: 800vh !important;
       height: 900vh;
       display: flex;
       justify-content: center;
@@ -585,6 +738,30 @@ display: none;
   display: none;
 }
 .img-kol{
+  display: none;
+}
+
+.img-center-kol{
+  display: none;
+}
+
+.i-m-g{
+  display: none;
+}
+
+.img-pol-row{
+  display: none;
+}
+
+.img-two{
+  display: none;
+}
+
+.img-row-10{
+  display: none;
+}
+
+.all-pointer{
   display: none;
 }
 }

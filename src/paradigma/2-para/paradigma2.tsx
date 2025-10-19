@@ -117,11 +117,24 @@ function Paradigma2() {
                             <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/07.jpg" alt="full" />
                         </div>
                     </div>
+                </div>
                     <div className="boxLocal-0-1-text">
                         <h5><strong>Lorem ipsum dolor</strong></h5>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer mollis egestas nam maximus erat id euismod egestas. Pellentesque sapien ac quam.</p>
                     </div>
-                </div>
+                    <div className="containeres-2">
+                        <div className="box-for-container-2 d-flex justify-content-center">
+                            <div className="property-box">
+                                <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/08.jpg" alt="" />
+                            </div>
+                            <div className="pro-2">
+                                <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/09.jpg" alt="" />
+                            </div>
+                        </div>
+                        <div className="containers-3">
+                            <img src="https://html5up.net/uploads/demos/paradigm-shift/images/gallery/thumbs/10.jpg" alt="" />
+                        </div>
+                    </div>
             </div>
         </>
     )

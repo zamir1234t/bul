@@ -3,18 +3,18 @@
   gap: 20px;
 }
 
-.icon-item {
+.icon-items {
   display: flex;
   flex-direction: column;
   align-items: center;
   font-size: 50px; 
 }
 
-.icon-item i {
+.icon-items i {
   color: gray;
 }
 
-.icon-item p {
+.icon-items p {
   margin-top: 5px;
   font-size: 14px;
   text-align: center; 

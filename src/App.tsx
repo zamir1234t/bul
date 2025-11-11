@@ -15,27 +15,27 @@ function App() {
           </div>
 
           <div className="icon-list">
-            <div className="icon-item">
+            <div className="icon-items">
               <i className="fa-regular fa-handshake"></i>
               <p>
                 Полностью <br />
                 <strong>адаптивный</strong>
               </p>
             </div>
-            <div className="icon-item">
+            <div className="icon-items">
               <i className="fa-regular fa-file-code"></i>
               <p>
                 Создано на основе <br /> интеллектуального <br />
                 <strong>HTML5 + CSS3</strong>
               </p>
             </div>
-            <div className="icon-item">
+            <div className="icon-items">
               <i className="fa-regular fa-sun"></i>
               <p>
                 Супер <br /> настраиваемый
               </p>
             </div>
-            <div className="icon-item">
+            <div className="icon-items">
               <i className="fa-regular fa-star-half-stroke"></i>
               <p>
                 100% бесплатно <br /> по лицензии <br /> Creative Commons

@@ -2,6 +2,8 @@ import React, { useState, useEffect, useCallback  } from "react";
 import "./paradigma.css";
 import Paradigma2 from "./2-para/paradigma2";
 import { motion, AnimatePresence } from "framer-motion";
+// import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 
 
@@ -102,8 +104,22 @@ function Paradigm() {
 }, [isOpen, isOpen2, isOpen3, isOpen4, isOpen5, isOpen6, isOpen7, isOpen8, isOpen9, isOpen10]);
 
 
+// навигация в другой компонент
+
+const navigate = useNavigate();
+const handleButtonClick = () => {
+  navigate('/');
+};
 
 
+const link = () => {
+  const links = 'https://t.me/paradigma';
+  window.open(links, '_blank')
+  return(links)
+}
+
+
+// принятие стиля в css для мобильной версии
 
 
   return (
@@ -123,13 +139,13 @@ function Paradigm() {
         </div>
 
         <div className="media-1button">
-          <button>back</button>
+          <button onClick={handleButtonClick}>back</button>
         </div>
 
         <div className="local">
           <div className="local-content">
-            <i className="fa-regular fa-paper-plane"></i>
-            <button onClick={() => dowlandfile("https://github.com/facebook/react/blob/main/packages/react-devtools/README.md#the-react-tab-shows-no-components")}>
+            <i onClick={link} className="fa-regular fa-paper-plane"></i>
+            <button onClick={() => dowlandfile("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWvx6bXTsIwLDlHMAQ3eSEvpOF7GmZvbYy4g&s")}>
               Download ({downloadCount})
             </button>
           </div>
